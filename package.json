@@ -1,0 +1,14 @@
+{
+  "name": "mark-complete",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "mark-complete.js",
+  "scripts": {
+    "start": "node mark-complete.js",
+    "mark:complete": "node mark-complete.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "node-fetch": "^3.3.2"
+  }
+}
